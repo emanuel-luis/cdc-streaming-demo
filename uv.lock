@@ -231,7 +231,7 @@ requires-dist = [
     { name = "dbt-duckdb", marker = "extra == 'analytics'", specifier = ">=1.11,<1.12" },
     { name = "delta-spark", marker = "extra == 'spark'", specifier = "==4.4.1" },
     { name = "duckdb", marker = "extra == 'analytics'", specifier = ">=2.0,<2.1" },
-    { name = "mssql-cdc-pyspark", marker = "extra == 'mssql'", specifier = "==1.0.0rc1" },
+    { name = "mssql-cdc-pyspark", marker = "extra == 'mssql'", specifier = "==1.0.0" },
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3" },
     { name = "pydantic-settings", specifier = ">=2.16" },
     { name = "pyspark", marker = "extra == 'spark'", specifier = "==4.2.0" },
@@ -1410,15 +1410,15 @@ wheels = [
 
 [[package]]
 name = "mssql-cdc-pyspark"
-version = "1.0.0rc1"
+version = "1.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mssql-python" },
     { name = "pyarrow" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9b/de/fbaeffe145b4f5f7098ea640b898add85dc6f667249b670283264e107534/mssql_cdc_pyspark-1.0.0rc1.tar.gz", hash = "sha256:923196102f0dee30f3002f34f4fff626cc56c54ee4b21f0bf62c7bd8692f3dad", size = 160842, upload-time = "2026-10-15T14:58:53.532Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/e7/41c8aca377bc7666f30f900cf2414d05f4d9bb03c8cfa7147ebc8545f32f/mssql_cdc_pyspark-1.0.0.tar.gz", hash = "sha256:d96e1dc99f27943912d35f04c75e87ec11c307013e401e65796bda5541f7a5a9", size = 160751, upload-time = "2026-11-16T17:11:36.226Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/df/c0/d619f0383f40159329676a41779568140d6ed977b86add4893bfa27eb394/mssql_cdc_pyspark-1.0.0rc1-py3-none-any.whl", hash = "sha256:a7ee075c9de22eb1776d587d899ba3c1aaf37ef6578684a5413c83b4fb632b65", size = 178264, upload-time = "2026-10-15T14:58:52.195Z" },
+    { url = "https://files.pythonhosted.org/packages/49/8e/bda2f19f3574d9fc7bc1f44603a08c0d2279c5852e51918759d81cedd56c/mssql_cdc_pyspark-1.0.0-py3-none-any.whl", hash = "sha256:ca9d09b97b3b880f38a837a947809cff8d32009cd13d52cafd1b0c9ebf90a838", size = 178212, upload-time = "2026-11-16T17:11:34.828Z" },
 ]
 
 [[package]]
