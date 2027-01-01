@@ -4,7 +4,7 @@
 # and `analytics` (dbt, DuckDB with its extensions, Streamlit; no JVM).
 
 FROM ghcr.io/astral-sh/uv:0.13.10 AS uv
-FROM eclipse-temurin:17.0.21_9-jre-noble AS jre
+FROM eclipse-temurin:17.0.21.1_2-jre-noble AS jre
 
 FROM python:3.12.16-slim-bookworm AS build-base
 COPY --from=uv /uv /usr/local/bin/uv
