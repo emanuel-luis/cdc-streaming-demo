@@ -13,7 +13,7 @@ ADD --checksum=sha256:5617917614455c6af7f28bbf001daf0b24e1d2f24141ff9183db895404
 RUN python -m zipfile -e /tmp/converter.zip /tmp/converter \
     && mv /tmp/converter/confluentinc-kafka-connect-protobuf-converter-${PROTOBUF_CONVERTER_VERSION}/lib /tmp/lib
 
-FROM quay.io/debezium/connect:3.7.0.Final
+FROM quay.io/debezium/connect:3.8.0.Final
 # A directory of its own under the plugin path: Connect loads it in an isolated class loader,
 # so its protobuf-java and Kotlin jars cannot clash with the Debezium connectors.
 COPY --from=protobuf-converter /tmp/lib/ /kafka/connect/confluent-protobuf-converter/
